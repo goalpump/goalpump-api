@@ -1,0 +1,17 @@
+{
+  "name": "@goalpump/sdk",
+  "version": "0.1.0",
+  "description": "Official TypeScript SDK for the Goalpump API",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest"
+  },
+  "author": "Goalpump Team",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
